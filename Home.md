@@ -4,7 +4,7 @@ Template match algorithm
     * Using a Gaussian template to find the correlation against a pixel neighborhood (defined by a Bresenham line)
     * Finding the standard deviation within a pixel neighborhood
 
-# FiberScore Parameters
+## FiberScore Parameters
 * L – Template length (λ-1)
 * K – Angular resolution of θ and
 * θ┴ (δθ = π/(2K))
